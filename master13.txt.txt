@@ -1,0 +1,2 @@
+This is my Git syntax practical.
+I am learning Git branches.
